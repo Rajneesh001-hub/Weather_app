@@ -1,0 +1,38 @@
+.bd{
+    background-color: lightslategray;
+    padding: 250px;
+    margin-left: 330px;
+}
+.cls{
+    
+    background-color:lightblue;
+    justify-content: center;
+    text-align: center;
+    width: 300px;
+    height: 200px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 5px 10px 20px #888888;
+
+}
+#location{
+    font-size: 15px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 3px;
+}
+#btn{
+    font-size: 17px;
+    border-radius: 2px;
+    background-color:lightcoral;
+    cursor: pointer;
+   
+    
+    
+}
+#btn:hover{
+    background-color: green;
+}
+.weather_info{
+    margin-top: 20px;
+}
